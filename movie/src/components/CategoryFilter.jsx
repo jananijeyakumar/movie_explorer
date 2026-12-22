@@ -1,12 +1,13 @@
+
 function CategoryFilter({ selectedCategory, onCategoryChange }) {
   const categories = [
     { id: "all", name: "All" },
-    { id: "28", name: "Action" },
-    { id: "35", name: "Comedy" },
-    { id: "18", name: "Drama" },
-    { id: "27", name: "Horror" },
-    { id: "10749", name: "Romance" },
-    { id: "878", name: "Sci-Fi" },
+    { id: "Action", name: "Action" },
+    { id: "Comedy", name: "Comedy" },
+    { id: "Drama", name: "Drama" },
+    { id: "Horror", name: "Horror" },
+    { id: "Romance", name: "Romance" },
+    { id: "Sci-Fi", name: "Sci-Fi" },
   ];
 
   return (
